@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "ほうらいいしかわ 宝町 寿司｜Omakase Sushi Wasyoku",
+    "weeklyHours": {
+      "日曜日の営業時間": "11:30-14:00, 17:00-21:30",
+      "月曜日の営業時間": "11:30-14:00, 17:00-21:30",
+      "火曜日の営業時間": "11:30-14:00, 17:00-21:30",
+      "水曜日の営業時間": "11:30-14:00, 17:00-21:30",
+      "木曜日の営業時間": "11:30-14:00, 17:00-21:30",
+      "金曜日の営業時間": "11:30-14:00, 17:00-21:30",
+      "土曜日の営業時間": "11:30-14:00, 17:00-21:30"
+    },
+    "source": "https://www.google.com/maps?cid=14636767671470417607",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "ほうらいいしかわ 宝町 寿司｜Omakase Sushi Wasyoku"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=14636767671470417607",
+    "https://horai-kyobashi.main.jp/",
+    "https://tabelog.com/tokyo/A1302/A130202/13294691/",
+    "https://www.hotpepper.jp/strJ001226929/",
+    "https://restaurant.ikyu.com/128317",
+    "https://res-reserve.com/ja/restaurants/horai-ishikawa"
+  ],
+  "photoSource": {
+    "folder": "1V3J0Y6gFDrTAsexFZBQeNFN8CqjEALFf",
+    "hero": {
+      "driveId": "1MMSQNp5MAnLVY4OLCXUenzFhzYzCmUDQ",
+      "title": "IMG_9075.JPG",
+      "width": 1400,
+      "height": 1054
+    },
+    "detail": {
+      "driveId": "1STmuPnYBG_VXTh3VM8byvm8eNXneKtL2",
+      "title": "IMG_9077.JPG",
+      "width": 1054,
+      "height": 1400
+    }
+  },
+  "omissions": [
+    "投稿Res ReserveはHTTP403。予約は到達・店名一致を確認した食べログへ。Instagramは確認できる公式リンクがないため未掲載。"
+  ]
+}
